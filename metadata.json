@@ -1,0 +1,11 @@
+{
+  "name": "IndicScript AI",
+  "description": "A comprehensive 3-stage tool for script writing, voice generation, and video production in Indic languages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
